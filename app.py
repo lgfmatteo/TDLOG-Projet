@@ -22,7 +22,7 @@ def obtenir_connexion_db():
 
 # Session de jeu -------------------------------------------------------------------------------------------------------------------------------------
 
-# Premier EndPoint, on commence par choisisr un quiz
+# Premier EndPoint, on commence par choisir un quiz
 @app.route('/api/selection_quiz', methods = ['GET'])
 def sélection_quiz():
     conn = obtenir_connexion_db()
